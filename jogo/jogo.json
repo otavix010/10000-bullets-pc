@@ -4,11 +4,23 @@
   "elf": "SLES_534.81",
   "cd_root": "",
   "exe": "10000bullets.exe",
+  "icone_capa": "https://otavix-launcher.otavix-launcher-servidor.workers.dev/v1/arquivos/arte/10000-bullets/capa.png",
   "iso_sha1": [
     "ef6d3c9563d0dca493e25de204cdcafe6f4c336d"
   ],
   "elf_sha1": [
     "8ca31a221c4f9ce81c9d3656baa66e66f60112d5"
   ],
-  "versao": "europeia, SLES-53481"
+  "versao": "europeia, SLES-53481",
+  "ambiente": {
+    "PS2X_VU1_NATIVO": "1",
+    "PS2X_GS_THREAD": "1",
+    "PS2X_MTVU": "0",
+    "PS2X_GS_FILA": "65536",
+    "PS2X_MTVU_FILA": "2048",
+    "PS2X_GS_THREADS": "4",
+    "PS2X_GS_GIRO": "0",
+    "PS2X_RELOGIO_REAL": "1",
+    "PS2X_ESTADOS": "1"
+  }
 }
