@@ -3,6 +3,17 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e espanhol (### es). As mais novas ficam em cima.
 
+## 06/12/2026 · 0.1.7
+### pt
+- **Motor PS2 0.1.40:** corrige duas falhas do motor achadas no Drakengard e no Drakengard 2: a cópia entre o scratchpad e a memória da VU0 não acontecia (o mundo 3D saía em triângulos lisos), e o VIF lia os dados errado quando o jogo nunca configura o ciclo de desempacotamento. Nos testes, este jogo segue igual.
+- **Linux (beta):** o gerador recomenda o GE-Proton (testado: GE-Proton 11), como o README.
+### en
+- **PS2 engine 0.1.40:** fixes two engine bugs found in Drakengard and Drakengard 2: copies between the scratchpad and VU0 memory did not happen (the 3D world came out as flat triangles), and the VIF misread data when a game never sets the unpack cycle. In testing, this game behaves the same.
+- **Linux (beta):** the generator recommends GE-Proton (tested: GE-Proton 11), like the README.
+### es
+- **Motor PS2 0.1.40:** corrige dos fallos del motor encontrados en Drakengard y Drakengard 2: la copia entre el scratchpad y la memoria de la VU0 no ocurría (el mundo 3D salía en triángulos lisos), y el VIF leía mal los datos cuando el juego nunca configura el ciclo de desempaquetado. En las pruebas, este juego sigue igual.
+- **Linux (beta):** el generador recomienda GE-Proton (probado: GE-Proton 11), como el README.
+
 ## 06/12/2026 · 0.1.6
 ### pt
 - **Jogável nos nossos testes:** com o motor PS2 0.1.39, o jogo mostra imagem, passa pela tela de título e pelas conversas do capítulo 1, chega ao mapa e entra na primeira missão com imagem e som; o save state salva e carrega dentro da missão.
