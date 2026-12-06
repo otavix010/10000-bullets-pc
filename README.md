@@ -39,7 +39,7 @@ Como o código do jogo não pode ser distribuído, **o seu PC gera e compila a p
 
 ## Estado atual: em desenvolvimento
 
-Começando: inicia e passa pela configuração do sistema, mas ainda não mostra imagem: para durante a inicialização do motor do jogo. Por enquanto, só para testes.
+Jogável nos nossos testes com o motor 0.1.39: passa pela escolha de idioma, pela tela de título e pelas conversas do capítulo 1, chega ao mapa da Itália e entra na primeira missão (o campo de tiro), com imagem e som; o personagem anda e atira, e o save state salva e carrega dentro da missão. Ainda em desenvolvimento: não jogamos o jogo inteiro e o desempenho ainda não foi medido.
 
 ## Plataformas
 
@@ -69,7 +69,8 @@ FPS de jogo, no motor publicado, sem a resolução interna (1x). **Só colocamos
 
 ## Problemas conhecidos
 
-- No motor publicado, o jogo pode **ficar sem imagem ou cair logo no início**. Está em correção; ainda não foi confirmado no motor novo.
+- **Save state no mapa:** se você carregar um save state feito no mapa da Itália e depois escolher um destino, a tela "Now Loading" pode não terminar. Dentro das missões o save state funciona; no mapa, use o save do próprio jogo (SAVE/LOAD no menu do mapa).
+- Nas versões anteriores do port, o jogo **ficava sem imagem** logo no início. Foi corrigido nesta versão (motor 0.1.39); se ainda acontecer com você, use "Reportar problema" no launcher.
 - Esta é a **versão europeia (PAL)** apenas (SLES-53481); outras regiões e versões são recusadas pelo gerador, com o motivo.
 
 ## Como gerar
@@ -127,7 +128,7 @@ Depois de atualizar o port, `gerar.cmd -RefazerDe 3` baixa o motor novo, retradu
 
 ## English summary
 
-A **native PC port** of *10.000 Bullets* (PlayStation 2, 2005) made by **static recompilation** with the project's own PS2 engine. **Work in progress.**
+A **native PC port** of *10.000 Bullets* (PlayStation 2, 2005) made by **static recompilation** with the project's own PS2 engine. **Work in progress**, playable in our tests with engine 0.1.39 (title, chapter 1 story, Italy map, first mission, save states inside missions).
 
 **Platforms:** Windows 10/11 only for now (Linux is not supported yet; only the *God of War: Ascension* port has a Linux beta). Performance is listed only where we measured it (see the table above); machines not listed are not measured yet. **Easiest: the [Otavix Launcher](https://github.com/otavix010/otavix-launcher/releases/latest).**
 

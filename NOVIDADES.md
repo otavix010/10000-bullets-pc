@@ -3,6 +3,23 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e espanhol (### es). As mais novas ficam em cima.
 
+## 06/12/2026 · 0.1.6
+### pt
+- **Jogável nos nossos testes:** com o motor PS2 0.1.39, o jogo mostra imagem, passa pela tela de título e pelas conversas do capítulo 1, chega ao mapa e entra na primeira missão com imagem e som; o save state salva e carrega dentro da missão.
+- **Mais funções do jogo traduzidas:** o mapa de entradas passou de 2368 para 8070 funções (as chamadas por ponteiro e por tabelas de salto).
+- **Gerador atual:** linha de progresso na compilação, ícone da capa e o gerador do Linux (`scripts/linux/gerar.sh`, ainda não testado com este jogo).
+- **Problema conhecido:** carregar um save state feito no mapa e depois escolher um destino pode deixar a tela "Now Loading" parada; no mapa, use o save do próprio jogo.
+### en
+- **Playable in our tests:** with PS2 engine 0.1.39, the game shows picture, goes through the title screen and the chapter 1 conversations, reaches the map and enters the first mission with picture and sound; save states save and load inside the mission.
+- **More game functions translated:** the entry list went from 2368 to 8070 functions (those called through pointers and jump tables).
+- **Current generator:** build progress line, cover icon and the Linux generator (`scripts/linux/gerar.sh`, not yet tested with this game).
+- **Known issue:** loading a save state made on the map and then choosing a destination can leave the "Now Loading" screen stuck; on the map, use the game's own save.
+### es
+- **Jugable en nuestras pruebas:** con el motor PS2 0.1.39, el juego muestra imagen, pasa por la pantalla de título y las conversaciones del capítulo 1, llega al mapa y entra en la primera misión con imagen y sonido; el save state guarda y carga dentro de la misión.
+- **Más funciones del juego traducidas:** la lista de entradas pasó de 2368 a 8070 funciones (las llamadas por puntero y por tablas de salto).
+- **Generador actual:** línea de progreso en la compilación, icono de la portada y el generador de Linux (`scripts/linux/gerar.sh`, aún no probado con este juego).
+- **Problema conocido:** cargar un save state hecho en el mapa y luego elegir un destino puede dejar la pantalla "Now Loading" detenida; en el mapa, usa el guardado del propio juego.
+
 ## 02/12/2026 · 0.1.5
 ### pt
 - **Pasta no lugar da ISO:** se você escolher uma pasta, o gerador usa a .iso que estiver nela (até 2 níveis abaixo, como o launcher). Sem nenhuma, ele diz o que achou na pasta (ISO compactada, imagem em outro formato, arquivos extraídos do disco, imagem incompleta ou pasta vazia), em português, inglês e espanhol, em vez de um erro genérico.
